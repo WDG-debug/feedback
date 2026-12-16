@@ -1,0 +1,27 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Dev: форма + сервер",
+      "type": "npm",
+      "script": "dev",
+      "isBackground": true,
+      "group": "build"
+    },
+    {
+      "label": "Build: сборка формы",
+      "type": "npm",
+      "script": "build",
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    },
+    {
+      "label": "Test: проверки по разделу 7 ТЗ",
+      "type": "npm",
+      "script": "test",
+      "group": "test"
+    }
+  ]
+}

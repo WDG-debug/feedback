@@ -1,0 +1,14 @@
+node_modules
+dist
+data
+*.log
+.env
+.env.*
+!.env.example
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/extensions.json
+.vs
+.idea
+.DS_Store
